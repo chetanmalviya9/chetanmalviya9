@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi 👋, I'm Chetan Malviya</h1>
 <h3 align="center">Backend Software Engineer | Node.js & TypeScript | AI/LLM Integration Enthusiast</h3>
 
@@ -8,6 +7,9 @@
   </a>
   <a href="mailto:chetanmalviya924@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail" />
+  </a>
+  <a href="https://leetcode.com/u/chetanmalviya924/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat&logo=leetcode&logoColor=white" />
   </a>
   <img src="https://img.shields.io/badge/Location-Indore%2C%20India-brightgreen?style=flat&logo=googlemaps" />
 </p>
@@ -111,6 +113,13 @@
 - Integrated payment gateways, WhatsApp Business API, Zoho APIs, and KYC verification services
 - Deployed centralized logging and monitoring (Sentry, CloudWatch, Slack alerts), reducing incident response time
 
+**Trainee (ITEP Programming Course)** — InfoBeans Foundation *(Feb 2022 – Feb 2023)*
+
+- Completed a 12-month intensive training covering JavaScript, Java (J2SE), Node.js, React.js, MySQL, and MongoDB
+- Built 5+ full-stack MERN projects, including authentication modules, REST APIs, and real-time applications
+- Gained hands-on exposure to Agile practices, version control (Git, GitHub), and deployment using Netlify
+- Practiced unit testing with Jest and applied industry coding standards
+
 ---
 
 ### 🏗️ Key Projects
@@ -160,6 +169,7 @@ Secure, scalable microservices-based financial processing platform.
 <p align="center">
   <a href="https://www.linkedin.com/in/chetan-malviya-029886241" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:chetanmalviya924@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/chetanmalviya924/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
 </p>
 
 <p align="center"><i>📞 +91-8839597780  |  📍 Indore, Madhya Pradesh, India</i></p>
