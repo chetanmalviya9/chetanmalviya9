@@ -91,7 +91,9 @@
 <p>
   <img src="https://img.shields.io/badge/-Jest-C21325?style=flat&logo=jest&logoColor=white" />
   <img src="https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/-GitHub%20Copilot-000000?style=flat&logo=githubcopilot&logoColor=white" />
+  <img src="https://img.shields.io/badge/-GitHub%20Copilot-000000?style=flat&logo=githubcopilot&logoColor=white" /> 
+  <img src="https://img.shields.io/badge/-Codex-000000?style=flat" />
+  <img src="https://img.shields.io/badge/-Claude%20Code-D97757?style=flat" /> 
   <img src="https://img.shields.io/badge/-Cursor-000000?style=flat" />
 </p>
 
